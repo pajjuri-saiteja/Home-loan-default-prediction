@@ -81,7 +81,7 @@ to explain decisions. At the default 0.5 threshold it catches about two thirds o
 |---|---|
 | Home_Loan_Default_Prediction.ipynb | Full analysis, models and reports (Task 1, Task 2, Model Comparison Report, Report on Challenges Faced) |
 | model_results.csv | Model comparison table |
-| feature_importance.csv | LightGBM feature importance |
+| feature_importance_top20.csv | Top 20 LightGBM feature importance |
 | risk_segments.csv | Risk segment summary |
 | requirements.txt | Python packages |
 
@@ -104,4 +104,5 @@ still needs several GB of free RAM and takes several minutes to run (Random Fore
 - Precision is low (about 0.19), so the model should support a human decision rather than replace it.
 
 ## Author
-Pajjuri Sai Teja | [LinkedIn link : https://www.linkedin.com/in/saiteja-pajjuri?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
+Pajjuri Sai Teja 
+LinkedIn link:- https://www.linkedin.com/in/saiteja-pajjuri?utm_source=share_via&utm_content=profile&utm_medium=member_ios
