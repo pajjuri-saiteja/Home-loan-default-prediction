@@ -104,5 +104,4 @@ still needs several GB of free RAM and takes several minutes to run (Random Fore
 - Precision is low (about 0.19), so the model should support a human decision rather than replace it.
 
 ## Author
-
-[Your Name] | [LinkedIn link]
+Pajjuri Sai Teja | [LinkedIn link : https://www.linkedin.com/in/saiteja-pajjuri?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
